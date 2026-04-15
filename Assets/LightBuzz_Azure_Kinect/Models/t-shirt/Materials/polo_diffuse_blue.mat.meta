@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6db0ccce6f3c101478b8eadf9e5640fc
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 157915
+  packageName: Body Tracking for Orbbec Femto Bolt, Mega, & Azure Kinect
+  packageVersion: 5.8.0
+  assetPath: Assets/LightBuzz_Azure_Kinect/Models/t-shirt/Materials/polo_diffuse_blue.mat
+  uploadId: 848068

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e057994df80c25e4fac5781a68a21652
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 157915
+  packageName: Body Tracking for Orbbec Femto Bolt, Mega, & Azure Kinect
+  packageVersion: 5.8.0
+  assetPath: Assets/LightBuzz_Azure_Kinect/Prefabs/Stickman Manager.prefab
+  uploadId: 848068

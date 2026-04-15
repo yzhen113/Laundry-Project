@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f48e0c97da177ff45b7c93235136bdec
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 157915
+  packageName: Body Tracking for Orbbec Femto Bolt, Mega, & Azure Kinect
+  packageVersion: 5.8.0
+  assetPath: Assets/LightBuzz_Azure_Kinect/Models/pants/Materials/jean_diffuse_blue.mat
+  uploadId: 848068

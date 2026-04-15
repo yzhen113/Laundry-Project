@@ -1,0 +1,2 @@
+# SxL-Unity-AzureKinect-Template
+

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e67ead7fa81485043b2cd4beea622d32
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 157915
+  packageName: Body Tracking for Orbbec Femto Bolt, Mega, & Azure Kinect
+  packageVersion: 5.8.0
+  assetPath: Assets/LightBuzz_Azure_Kinect/LightBuzz_Azure_Kinect_Documentation.pdf
+  uploadId: 848068

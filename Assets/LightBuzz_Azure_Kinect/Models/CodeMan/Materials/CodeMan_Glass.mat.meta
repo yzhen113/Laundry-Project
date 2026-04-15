@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 0fd1a1e0d8048b94b93ca3796f1408a1
+timeCreated: 1528318552
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 157915
+  packageName: Body Tracking for Orbbec Femto Bolt, Mega, & Azure Kinect
+  packageVersion: 5.8.0
+  assetPath: Assets/LightBuzz_Azure_Kinect/Models/CodeMan/Materials/CodeMan_Glass.mat
+  uploadId: 848068

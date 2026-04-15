@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a2ec6221b7ab6924d8a639343a9fdb3e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 157915
+  packageName: Body Tracking for Orbbec Femto Bolt, Mega, & Azure Kinect
+  packageVersion: 5.8.0
+  assetPath: Assets/LightBuzz_Azure_Kinect/Prefabs/HandCursor.prefab
+  uploadId: 848068

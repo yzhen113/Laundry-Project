@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 97ee8834deed17f40b1379934bc52463
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 157915
+  packageName: Body Tracking for Orbbec Femto Bolt, Mega, & Azure Kinect
+  packageVersion: 5.8.0
+  assetPath: Assets/LightBuzz_Azure_Kinect/Prefabs/Point Cloud.prefab
+  uploadId: 848068
